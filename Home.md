@@ -2,7 +2,7 @@
 
 <p><br></p>
 
-## Snip and Pin to Screen
+### Snip and Pin to Screen
 
 **What is Snip and Pin to Screen?**
 * Snip and Pin to Screen is a [Rainmeter](https://www.rainmeter.net) skin for Microsoft Windows.
@@ -16,7 +16,7 @@
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/arrow_up.svg" /></a></p>
 
-## Acknowledgments
+### Acknowledgments
 
 Snip and Pin to Screen has been created as a Rainmeter skin, inspired by [atto](https://beckorz.github.io/atto/) (Windows app, c++) by [beckorz](https://github.com/beckorz)
 
