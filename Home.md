@@ -3,3 +3,39 @@
 <p><br></p>
 
 ## Snip and Pin to Screen
+
+### What is Snip and Pin to Screen?
+* Snip and Pin to Screen is a [Rainmeter](https://www.rainmeter.net) skin for Microsoft Windows.
+* It is a kind of screenshot (screen capture) tool.
+* It is a simple image viewer.
+### What isn't Snip and Pin to Screen?
+* It is not a video recorder.
+* It is not a graphics editor.
+* It does not have a slideshow functionality.
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/arrow_up.svg" /></a></p>
+
+## Acknowledgments
+
+Snip and Pin to Screen has been created as a Rainmeter skin, inspired by [atto](https://beckorz.github.io/atto/) (Windows app, c++) by [beckorz](https://github.com/beckorz)
+
+#### App
+* [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [Community](https://forum.rainmeter.net/)  
+#### Plugin
+* [RunCommand](https://docs.rainmeter.net/manual/plugins/runcommand/), [FileView](https://docs.rainmeter.net/manual/plugins/fileview/), [HotKey.dll](https://github.com/brianferguson/HotKey.dll) by [Brian](https://github.com/brianferguson)
+* [ConfigActive](https://forum.rainmeter.net/viewtopic.php?t=28720), [ImageSize](https://forum.rainmeter.net/viewtopic.php?t=18822) by [jsmorley](https://github.com/jsmorley)
+* [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)
+* [Drag&Drop](https://forum.rainmeter.net/viewtopic.php?t=23107) by [TheAzack9](https://github.com/TheAzack9)
+* [TrayIcon](https://github.com/deathcrafter/PluginTrayIcon), [Focus](https://forum.rainmeter.net/viewtopic.php?t=37989)  by [deathcrafter](https://github.com/deathcrafter)
+* [FileChoose](https://forum.rainmeter.net/viewtopic.php?t=33767) by Setsukka
+#### Addon
+* [NirCmd](https://www.nirsoft.net/utils/nircmd.html) by [NirSoft](https://www.nirsoft.net)  
+nircmd.exe (64 bit) SHA256 `7160db2b7a6680480e64f0845512d203a575f807831faf9a652aaef0988f876c`  
+#### Font
+* [tabler Icons](https://github.com/tabler/tabler-icons), [Material Icons](https://fonts.google.com/icons?icon.set=Material+Icons), [Fira Mono](https://fonts.google.com/specimen/Fira+Mono)
+#### Code
+* [Advanced custom skin context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)
+* [Win10 AppliedDPI Registry Value for Scaling (Single Monitor)](https://forum.rainmeter.net/viewtopic.php?t=31395) by [eclectic-tech](https://www.deviantart.com/eclectic-tech)
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/arrow_up.svg" /></a></p>
+
