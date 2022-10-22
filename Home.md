@@ -40,7 +40,7 @@ Snip and Pin to Screen has been created as a Rainmeter skin, inspired by [atto](
 **App**
 * [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [Community](https://forum.rainmeter.net/)  
 
-**Plugin**
+**Plugins**
 * [RunCommand](https://docs.rainmeter.net/manual/plugins/runcommand/), [FileView](https://docs.rainmeter.net/manual/plugins/fileview/), [HotKey.dll](https://github.com/brianferguson/HotKey.dll) by [Brian](https://github.com/brianferguson)
 * [ConfigActive](https://forum.rainmeter.net/viewtopic.php?t=28720), [ImageSize](https://forum.rainmeter.net/viewtopic.php?t=18822) by [jsmorley](https://github.com/jsmorley)
 * [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)
@@ -52,7 +52,7 @@ Snip and Pin to Screen has been created as a Rainmeter skin, inspired by [atto](
 * [NirCmd](https://www.nirsoft.net/utils/nircmd.html) by [NirSoft](https://www.nirsoft.net)  
 nircmd.exe (64 bit) SHA256 `7160db2b7a6680480e64f0845512d203a575f807831faf9a652aaef0988f876c`  
 
-**Font**
+**Fonts**
 * [tabler Icons](https://github.com/tabler/tabler-icons), [Material Icons](https://fonts.google.com/icons?icon.set=Material+Icons), [Fira Mono](https://fonts.google.com/specimen/Fira+Mono)
 
 **Code**
