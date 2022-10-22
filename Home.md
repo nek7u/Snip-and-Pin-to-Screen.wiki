@@ -21,7 +21,7 @@
 **This skin consists of three parts.**  
 |Name|Preview|Functionality|
 |:-|:-:|:-|
-|**Icon**|<img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/screenshot.svg" width="24" height="24" />|* Start capturing<br>* Capture settings<br>* Load Viewer|
+|**Icon**|<img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/screenshot.svg" width="24" height="24" />|* Start capturing<br>* Settings for Capture<br>* Load Viewer|
 |**Capture**|![](https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/getting_started/capture.preview.png)|* Take a screenshot and save image file to disk|
 |**Viewer**|![](https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/getting_started/viewer.preview.png)|* Display captured images<br>* Display favorite images<br>* Pin to screen|
 
