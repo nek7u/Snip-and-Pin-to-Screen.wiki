@@ -31,6 +31,12 @@
 📦 [SnipAndPinToScreen.rmskin](https://github.com/nek7u/Snip-and-Pin-to-Screen/releases/latest/download/SnipAndPinToScreen.rmskin) (1.5MB, GitHub.com)  
 SHA256 `d1779783265b532c7dc69f3f83c93b9c4764f2588cd8335781f52cbf478cdde4`  
 
+> 💡 The default location of the skin installed    
+> &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\Snip and Pin to Screen`  
+
+> 💡 On the high resolution monitors like 2560x1440(WQHD), 3840x2160(4K) environment, you need to follow the few steps.  
+> See 📙 [Excluding the Rainmeter.exe from Windows automatic scaling](https://github.com/nek7u/Snip-and-Pin-to-Screen/wiki/4.-How-to#windows-scaling)  
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/arrow_up.svg" /></a></p>
 
 ### Acknowledgments
