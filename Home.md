@@ -22,7 +22,7 @@
 |Name|Preview|Functionality|Description|
 |:-|:-:|:-|:-|
 |**Icon**|<img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/screenshot.svg" width="24" height="24" />|* Start capturing<br>* Settings for Capture<br>* Load Viewer|The icon appears on the notification area.<br>Left click on the icon to start capturing.|
-|**Capture**|![](https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/getting_started/capture.preview.png)|* Take a screenshot<br>* Save a image file to storage<br>* Copy to clipboard|The default storage location of the screenshot files is<br> `C:\Users\%UserName%\Pictures\Snip and Pin to Screen`|
+|**Capture**|![](https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/getting_started/capture.preview.png)|* Take a screenshot<br>* Save a image file<br>* Copy to clipboard|The default storage location of the screenshot files is<br> `C:\Users\%UserName%\Pictures\Snip and Pin to Screen`|
 |**Viewer**|![](https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/getting_started/viewer.preview.png)|* Display captured images<br>* Display favorite pictures<br>* Pin to screen|Scroll the mouse wheel to change pictures.<br>|
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/arrow_up.svg" /></a></p>
