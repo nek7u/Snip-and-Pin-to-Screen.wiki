@@ -2,7 +2,7 @@
 
 <p><br></p>
 
-### Snip and Pin to Screen
+## Snip and Pin to Screen
 
 ![preview](https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/home/preview.gif)
 
