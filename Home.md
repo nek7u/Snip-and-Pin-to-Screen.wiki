@@ -51,7 +51,7 @@ Snip and Pin to Screen has been created as a Rainmeter skin, inspired by [atto](
 * [ConfigActive](https://forum.rainmeter.net/viewtopic.php?t=28720), [ImageSize](https://forum.rainmeter.net/viewtopic.php?t=18822) by [jsmorley](https://github.com/jsmorley)
 * [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)
 * [Drag&Drop](https://forum.rainmeter.net/viewtopic.php?t=23107) by [TheAzack9](https://github.com/TheAzack9)
-* [TrayIcon](https://github.com/deathcrafter/PluginTrayIcon), [Focus](https://forum.rainmeter.net/viewtopic.php?t=37989)  by [deathcrafter](https://github.com/deathcrafter)
+* [TrayIcon](https://forum.rainmeter.net/viewtopic.php?t=39924), [Focus](https://forum.rainmeter.net/viewtopic.php?t=37989)  by [deathcrafter](https://github.com/deathcrafter)
 * [FileChoose](https://forum.rainmeter.net/viewtopic.php?t=33767) by Setsukka
 
 **Addon**
