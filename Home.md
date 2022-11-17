@@ -42,8 +42,8 @@ SHA256 `0d82cf8472f5c4f7ca216e0536c340a7ab91fd29630ad83f79e8a4270d770d42`
 ## Changelog
 * 2022-11-18
   * Icon: Added `Snip and Pin to Screen\Skin.noTrayIcon.ini`.
-  * Icon: Updated Apps and Open folder menu default items.
   * Icon: Updated `TrayIcon.dll` plugin (from 155 KB to 1.22 MB, same version number, new file)
+  * Icon: Updated Apps and Open folder menu default items.
   * Icon: Fixed Changing tray icon functionality was not working.
   * Viewer: Added **Rounded corners** option for images.
   * Viewer: Added **Border** options.
