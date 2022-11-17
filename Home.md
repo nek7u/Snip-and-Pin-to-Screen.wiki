@@ -40,7 +40,7 @@ SHA256 `0d82cf8472f5c4f7ca216e0536c340a7ab91fd29630ad83f79e8a4270d770d42`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog
-* 2022-11-18
+* 2022-11-18 (YYYY-MM-DD)
   * Icon: Added `Snip and Pin to Screen\Skin.noTrayIcon.ini`.
   * Icon: Updated `TrayIcon.dll` plugin (from 155 KB to 1.22 MB, same version number, new file)
   * Icon: Updated Apps and Open folder menu default items.
@@ -53,7 +53,7 @@ SHA256 `0d82cf8472f5c4f7ca216e0536c340a7ab91fd29630ad83f79e8a4270d770d42`
   Update note: `Rainmeter Skin Installer` window, check ✅ **TrayIcon.dll** and <kbd>Install</kbd>
 (same version number 1.1.0.0, but new file)
 
-* 2022-10-22 (YYYY-MM-DD)
+* 2022-10-22
   * Initial release.
 
 
