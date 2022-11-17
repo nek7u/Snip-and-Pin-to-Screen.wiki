@@ -22,8 +22,8 @@
 |Preview|Functionality|Description|
 |:-:|:-|:-|
 |**Icon**<br><img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/screenshot.svg" width="24" height="24" />|* Start capturing<br>* Settings for Capture<br>* Load Viewer|The icon appears on the notification area.<br>Left click on the icon to start capturing.<br>Right click on the icon to load Viewer.|
-|**Capture**<br>![](https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/getting_started/capture.preview.png)|* Take a screenshot<br>* Save a image file<br>* Copy to clipboard|The default storage location of the screenshot files is<br> `C:\Users\%UserName%\Pictures\Snip and Pin to Screen`.<br>Right click on the border to change color.|
-|**Viewer**<br>![](https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/getting_started/viewer.preview.png)|* Display captured images<br>* Display favorite pictures<br>* Pin to screen|Scroll the mouse wheel to change pictures.<br>Drag & Drop an image file to display.<br>Right click on the button to change color.|
+|**Capture**<br>![](https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/getting_started/capture.preview.png)|* Take a screenshot<br>* Save an image file<br>* Copy to clipboard|The default storage location of the screenshot files is<br> `C:\Users\%UserName%\Pictures\Snip and Pin to Screen`.<br>Right click on the border to change color.|
+|**Viewer**<br>![](https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/getting_started/viewer.preview.png)|* Display captured images<br>* Display favorite pictures<br>* Pin to screen<br>* Color filter|Scroll the mouse wheel to change pictures.<br>Drag & Drop an image file to display.<br>Right click on the button to change color.|
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/arrow_up.svg" /></a></p>
 
