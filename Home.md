@@ -28,14 +28,34 @@
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/arrow_up.svg" /></a></p>
 
 ## Download
-📦 [SnipAndPinToScreen.rmskin](https://github.com/nek7u/Snip-and-Pin-to-Screen/releases/latest/download/SnipAndPinToScreen.rmskin) (1.5MB, GitHub.com)  
-SHA256 `d1779783265b532c7dc69f3f83c93b9c4764f2588cd8335781f52cbf478cdde4`  
+📦 [SnipAndPinToScreen.rmskin](https://github.com/nek7u/Snip-and-Pin-to-Screen/releases/latest/download/SnipAndPinToScreen.rmskin) (2 MB, GitHub.com)  
+SHA256 `0d82cf8472f5c4f7ca216e0536c340a7ab91fd29630ad83f79e8a4270d770d42`  
 
 > 💡 The default location of the skin installed    
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\Snip and Pin to Screen`  
 
 > 💡 On the high resolution monitors like 2560x1440(WQHD), 3840x2160(4K) environment, you need to follow the few steps.  
 > See [Excluding the Rainmeter.exe from Windows automatic scaling](https://github.com/nek7u/Snip-and-Pin-to-Screen/wiki/4.-How-to#windows-scaling)  
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/arrow_up.svg" /></a></p>
+
+## Changelog
+* 2022-11-18
+  * Icon: Added `Snip and Pin to Screen\Skin.noTrayIcon.ini`.
+  * Icon: Updated Apps and Open folder menu default items.
+  * Icon: Updated `TrayIcon.dll` plugin (from 155 KB to 1.22 MB, same version number, new file)
+  * Icon: Fixed Changing tray icon functionality was not working.
+  * Viewer: Added **Rounded corners** option for images.
+  * Viewer: Added **Border** options.
+  * Viewer: Added **Color filter** options.
+  * Viewer: Fixed Settings > `Show button` was not working.
+
+  Update note: `Rainmeter Skin Installer` window, check ✅ **TrayIcon.dll** and <kbd>Install</kbd>
+(same version number 1.1.0.0, but new file)
+
+* 2022-10-22 (YYYY-MM-DD)
+  * Initial release.
+
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/arrow_up.svg" /></a></p>
 
