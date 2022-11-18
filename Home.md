@@ -75,8 +75,8 @@ Snip and Pin to Screen has been created as a Rainmeter skin, inspired by [atto](
 * [FileChoose](https://forum.rainmeter.net/viewtopic.php?t=33767) by Setsukka
 
 **Addon**
-* [NirCmd](https://www.nirsoft.net/utils/nircmd.html) by [NirSoft](https://www.nirsoft.net)  
-nircmd.exe (64 bit) SHA256 `7160db2b7a6680480e64f0845512d203a575f807831faf9a652aaef0988f876c`  
+* [nircmd.exe](https://www.nirsoft.net/utils/nircmd.html) (64 bit) by [NirSoft](https://www.nirsoft.net), SHA256 `7160db2b7a6680480e64f0845512d203a575f807831faf9a652aaef0988f876c`  
+* filever.exe (32 bit) by Microsoft, SHA256 `FF361B98D12F9E1B0F16AAF6248C0431BBDA7AA49912521C6865DFE68C675F30`
 
 **Fonts**
 * [tabler Icons](https://github.com/tabler/tabler-icons), [Material Icons](https://fonts.google.com/icons?icon.set=Material+Icons), [Fira Mono](https://fonts.google.com/specimen/Fira+Mono)
