@@ -29,7 +29,7 @@
 
 ## Download
 📦 [SnipAndPinToScreen.rmskin](https://github.com/nek7u/Snip-and-Pin-to-Screen/releases/latest/download/SnipAndPinToScreen.rmskin) (2 MB, GitHub.com)  
-SHA256 `1635b40d11f7ed4bf46c16f97ce9042b08d0116de6989050010296f369e76e89`  
+SHA256 `56881c607f5b2a9405b1dc16c50e07f10d5996986222af9fb9395191f183ff42`  
 
 > 💡 The default location of the skin installed    
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\Snip and Pin to Screen`  
