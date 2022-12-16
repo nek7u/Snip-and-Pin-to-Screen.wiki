@@ -40,7 +40,10 @@ SHA256 `56881c607f5b2a9405b1dc16c50e07f10d5996986222af9fb9395191f183ff42`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Snip-and-Pin-to-Screen/main/w/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog
-* 2022-11-18 (YYYY-MM-DD)
+* 2022-12-14 (YYYY-MM-DD)
+  * Viewer: Added more color filter options.
+
+* 2022-11-18
   * Icon: Added `Snip and Pin to Screen\Skin.noTrayIcon.ini`.
   * Icon: Updated `TrayIcon.dll` plugin (from 155 KB to 1.22 MB, same version number, new file)
   * Icon: Updated Apps and Open folder menu default items.
